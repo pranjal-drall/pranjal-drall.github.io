@@ -131,6 +131,12 @@ function toggleAbstract(id) {
 <h2 class="research-section">Popular Writing</h2>
 
 <div class="publication-item">
+  <div class="publication-title">Private Equity Is Buying Life Insurers, and the Public Bears the Heightened Risk.</div>
+  <div class="coauthors">with <a href="https://sites.google.com/view/andrewgranato/">Andrew Granato</a></div>
+  <div class="coauthors paper-detail"><strong><a class="paper-detail-label-link" href="https://www.promarket.org/2026/09/24/private-equity-is-buying-life-insurers-and-the-public-bears-the-heightened-risk/">ProMarket</a></strong> (2026)</div>
+</div>
+
+<div class="publication-item">
   <div class="publication-title">The Pro Sports Liquidity Escape Hatch</div>
   <div class="coauthors">with <a href="https://sites.google.com/view/andrewgranato/">Andrew Granato</a></div>
   <div class="coauthors paper-detail"><strong><a class="paper-detail-label-link" href="https://www.bloomberg.com/news/newsletters/2026-08-25/the-pro-sports-liquidity-escape-hatch?srnd=undefined">Bloomberg</a></strong> (2026)</div>
