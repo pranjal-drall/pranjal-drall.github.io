@@ -110,12 +110,6 @@ function toggleAbstract(id) {
 </div>
 
 <div class="publication-item">
-  <div class="publication-title">Same Loan, Different Marks: Fees, Governance, and Valuation in Private Credit</div>
-  <div class="coauthors">with <a href="https://pcg.law.harvard.edu/fellows/">Ben Bates</a></div>
-  <div class="coauthors paper-detail"><strong>Presentations</strong> <a href="https://www.aals.org/sections/list/financial-regulation/">AALS Mid-Year Financial Regulation Workshop (2026)</a> | <a href="https://www.law.northwestern.edu/research-faculty/events/conferences/cels-2026/">Conference on Empirical Legal Studies (CELS, 2026)</a> | <a href="https://finance-pillar.wharton.upenn.edu/insolvency-restructuring-conference/2026-agenda/">Wharton-Chicago-Harvard Insolvency and Restructuring Conference (2026)</a></div>
-</div>
-
-<div class="publication-item">
   <div class="publication-title">A Market Based Approach to Public Utility Ratemaking</div>
   <div class="coauthors">with <a href="https://www.economicliberties.us/mark-ellis/">Mark Ellis</a>, <a href="https://law.yale.edu/joshua-macey">Josh Macey</a>, and <a href="https://law.yale.edu/jonathan-r-macey">Jonathon Macey</a></div>
   {% comment %}
