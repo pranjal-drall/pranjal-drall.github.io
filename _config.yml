@@ -248,6 +248,10 @@ collections:
 
 # These settings control how pages and collections are included in the site
 defaults:
+  - scope:
+      path: "files/farms_draft.pdf"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""

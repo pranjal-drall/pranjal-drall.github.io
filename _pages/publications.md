@@ -72,19 +72,6 @@ function toggleAbstract(id) {
 <h2 class="research-section">Working Papers</h2>
 
 <div class="publication-item">
-  <div class="publication-title">The Economic Consequences of Foreclosure Suspensions in the Great Depression</div>
-  <div class="coauthors">with <a href="https://ewanrawcliffe.com/">Ewan Rawcliffe</a></div>
-  <div class="coauthors paper-detail"><strong>Presentations</strong> <a href="https://www.amlecon.org/alea-meeting.html">American Law and Economics Association (2026)</a></div>
-  <div class="publication-buttons">
-    <button class="btn btn--abstract" onclick="toggleAbstract('foreclosure-abstract')">Abstract</button>
-    <a class="btn btn--primary" href="/files/farms_draft.pdf">Draft</a>
-  </div>
-  <div id="foreclosure-abstract" class="abstract-content">
-    <p>We study the effects of mortgage forbearance on local economies and individuals. During the Great Depression, twenty-five states adopted foreclosure moratoria that temporarily prevented lenders from seizing farms. By interrupting foreclosures during systemic crises, forbearance policies can avert fire sales, stabilize bank balance sheets, and dampen credit contractions. At the same time, they can raise the cost of capital and entrench land in the hands of less productive operators. We empirically evaluate these trade-offs using county-level agricultural data and linked full-count census records. We show that the moratoria preserved at least 250,000 farms nationwide and that counties most exposed to mortgages, and thus foreclosure risk, experienced a persistent 15% increase in the number of farms. Farmers protected by the policy, and their children, were significantly more likely to remain in agriculture and less likely to transition into manufacturing even two decades later. The moratoria shifted agricultural production toward smaller, more labor-intensive farms operating on more marginal land with lower capital intensity. The resulting delay in consolidation depressed farm revenues and asset values. At the same time, the policies raised local borrowing costs by roughly 10% during a period of substantial interest-rate convergence. We also find suggestive evidence that highly exposed counties developed weaker manufacturing sectors in the long run, consistent with slower labor reallocation out of agriculture. Taken together, our results show that well-intentioned policies that temporarily suspend creditor remedies can have significant long-run costs.</p>
-  </div>
-</div>
-
-<div class="publication-item">
   <div class="publication-title">The Limits of Zoning Preemption: Public Opinion and the Abundance Agenda</div>
   <div class="coauthors">with Kishore Chundi and <a href="https://law.yale.edu/yehonatan-givati">Yehonatan Givati</a></div>
   <div class="publication-buttons">
@@ -97,6 +84,18 @@ function toggleAbstract(id) {
 </div>
 
 <h2 class="research-section">Works in Progress</h2>
+
+<div class="publication-item" id="foreclosure-suspensions">
+  <div class="publication-title">The Economic Consequences of Foreclosure Suspensions in the Great Depression</div>
+  <div class="coauthors">with <a href="https://ewanrawcliffe.com/">Ewan Rawcliffe</a></div>
+  <div class="coauthors paper-detail"><strong>Presentations</strong> <a href="https://www.amlecon.org/alea-meeting.html">American Law and Economics Association (2026)</a></div>
+  <div class="publication-buttons">
+    <button class="btn btn--abstract" onclick="toggleAbstract('foreclosure-abstract')">Abstract</button>
+  </div>
+  <div id="foreclosure-abstract" class="abstract-content">
+    <p>We study the effects of mortgage forbearance on local economies and individuals. During the Great Depression, twenty-five states adopted foreclosure moratoria that temporarily prevented lenders from seizing farms. By interrupting foreclosures during systemic crises, forbearance policies can avert fire sales, stabilize bank balance sheets, and dampen credit contractions. At the same time, they can raise the cost of capital and entrench land in the hands of less productive operators. We empirically evaluate these trade-offs using county-level agricultural data and linked full-count census records. We show that the moratoria preserved at least 250,000 farms nationwide and that counties most exposed to mortgages, and thus foreclosure risk, experienced a persistent 15% increase in the number of farms. Farmers protected by the policy, and their children, were significantly more likely to remain in agriculture and less likely to transition into manufacturing even two decades later. The moratoria shifted agricultural production toward smaller, more labor-intensive farms operating on more marginal land with lower capital intensity. The resulting delay in consolidation depressed farm revenues and asset values. At the same time, the policies raised local borrowing costs by roughly 10% during a period of substantial interest-rate convergence. We also find suggestive evidence that highly exposed counties developed weaker manufacturing sectors in the long run, consistent with slower labor reallocation out of agriculture. Taken together, our results show that well-intentioned policies that temporarily suspend creditor remedies can have significant long-run costs.</p>
+  </div>
+</div>
 
 <div class="publication-item">
   <div class="publication-title">Exit, Voice, and Valuation in Private Credit</div>
